@@ -7,3 +7,5 @@ https://developer.android.com/studio
 https://www.tutorialkart.com/kotlin-android/get-started-with-android-game-development/
 
 https://www.tutorialkart.com/kotlin-android-tutorial/
+
+https://kotlinlang.org/docs/tutorials/jvm-get-started.html
