@@ -3,3 +3,5 @@
 https://libgdx.badlogicgames.com/features.html
 
 https://developer.android.com/studio
+
+https://www.tutorialkart.com/kotlin-android/get-started-with-android-game-development/
