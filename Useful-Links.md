@@ -11,3 +11,5 @@ https://www.tutorialkart.com/kotlin-android-tutorial/
 https://kotlinlang.org/docs/tutorials/jvm-get-started.html
 
 https://www.androidauthority.com/android-game-java-785331/
+
+https://dev.to/jamesthomson/svg-tricks-kickass-hotspots-904
