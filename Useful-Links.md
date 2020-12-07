@@ -9,3 +9,5 @@ https://www.tutorialkart.com/kotlin-android/get-started-with-android-game-develo
 https://www.tutorialkart.com/kotlin-android-tutorial/
 
 https://kotlinlang.org/docs/tutorials/jvm-get-started.html
+
+https://www.androidauthority.com/android-game-java-785331/
