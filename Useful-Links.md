@@ -13,3 +13,5 @@ https://kotlinlang.org/docs/tutorials/jvm-get-started.html
 https://www.androidauthority.com/android-game-java-785331/
 
 https://dev.to/jamesthomson/svg-tricks-kickass-hotspots-904
+
+https://developer.android.com/codelabs/kotlin-android-training-add-navigation#0
