@@ -14,4 +14,8 @@ https://www.androidauthority.com/android-game-java-785331/
 
 https://dev.to/jamesthomson/svg-tricks-kickass-hotspots-904
 
+### Navigation and Fragments
+
 https://developer.android.com/codelabs/kotlin-android-training-add-navigation#0
+
+https://github.com/google-developer-training/android-kotlin-fundamentals-apps/tree/master/AndroidTriviaNavigation
